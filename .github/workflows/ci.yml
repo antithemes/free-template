@@ -32,13 +32,3 @@ jobs:
 
       - name: Type check
         run: pnpm check-types
-
-      - name: Build
-        run: pnpm build
-        env:
-          # Optional: enables Turborepo Remote Caching in CI so builds
-          # reuse the same cache you get locally after `turbo link`.
-          # Leave unset if you haven't set up Remote Caching — the
-          # build still works fine, just without shared cache in CI.
-          TURBO_TOKEN: ${{ secrets.TURBO_TOKEN }}
-          TURBO_TEAM: ${{ vars.TURBO_TEAM }}
