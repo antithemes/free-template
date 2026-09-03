@@ -1,3 +1,5 @@
+import { IconPawFilled } from "@tabler/icons-react";
+
 const Footer = () => {
   return (
     <footer className="pt-16 pb-6">
@@ -5,14 +7,8 @@ const Footer = () => {
         <div className="mb-8 grid grid-cols-2 gap-6 sm:mb-12 sm:gap-8 md:grid-cols-4">
           <div className="col-span-2 md:col-span-1">
             <div className="mb-4 flex items-center gap-2">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl border-3 border-[rgba(0,0,0,0.1)] bg-primary">
-                <svg
-                  className="h-7 w-7 text-white"
-                  fill="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M4.5 9.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5zm15 0a2.5 2.5 0 100-5 2.5 2.5 0 000 5zm-12.5 5a2.5 2.5 0 100-5 2.5 2.5 0 000 5zm10 0a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM12 21c3.5 0 6-2.5 6-6 0-2-1.5-4-3-5s-3-1-3-1-1.5 0-3 1-3 3-3 5c0 3.5 2.5 6 6 6z" />
-                </svg>
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl border-3 border-[rgba(0,0,0,0.1)] bg-primary text-white">
+                <IconPawFilled />
               </div>
               <span className="font-bold text-foreground text-xl">
                 Pawsitive
@@ -174,7 +170,14 @@ const Footer = () => {
         </div>
         <div className="flex flex-col items-center justify-between gap-4 border-border border-t-3 pt-8 md:flex-row">
           <p className="font-medium text-muted-foreground text-sm">
-            © {new Date().getFullYear()} Pawsitive. All rights reserved. 🐾
+            © {new Date().getFullYear()} Pawsitive. All rights reserved. 🐾 This
+            template is made with ❤️ by{" "}
+            <a
+              className="text-primary underline"
+              href="https://mikhail-abdillah"
+            >
+              Mikhail
+            </a>
           </p>
           <div className="flex flex-wrap gap-6 font-medium text-muted-foreground text-sm">
             <a
