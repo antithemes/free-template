@@ -3,7 +3,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "group/button inline-flex shrink-0 select-none items-center justify-center whitespace-nowrap rounded-none border border-transparent bg-clip-padding font-semibold text-xs uppercase tracking-widest outline-none transition-all focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/30 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-2 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg:not([class*='size-'])]:size-3.5 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  "group/button inline-flex shrink-0 select-none items-center justify-center whitespace-nowrap rounded-md border border-transparent bg-clip-padding font-semibold text-sm uppercase tracking-widest outline-none transition-all focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/30 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-2 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg:not([class*='size-'])]:size-3.5 [&_svg]:pointer-events-none [&_svg]:shrink-0",
   {
     defaultVariants: {
       size: "default",
@@ -12,14 +12,14 @@ const buttonVariants = cva(
     variants: {
       size: {
         default:
-          "h-10 gap-1.5 px-6 has-data-[icon=inline-start]:ps-4 has-data-[icon=inline-end]:pe-4",
+          "h-12 gap-1.5 px-6 has-data-[icon=inline-start]:ps-4 has-data-[icon=inline-end]:pe-4",
         icon: "size-10",
         "icon-lg": "size-11",
         "icon-sm": "size-9",
         "icon-xs": "size-7 [&_svg:not([class*='size-'])]:size-3",
-        lg: "h-11 gap-1.5 px-8 has-data-[icon=inline-start]:ps-5 has-data-[icon=inline-end]:pe-5",
-        sm: "h-9 gap-1 px-4 has-data-[icon=inline-start]:ps-3 has-data-[icon=inline-end]:pe-3",
-        xs: "h-7 gap-1 px-3 has-data-[icon=inline-start]:ps-2 has-data-[icon=inline-end]:pe-2 [&_svg:not([class*='size-'])]:size-3",
+        lg: "h-14 gap-1.5 px-8 has-data-[icon=inline-start]:ps-5 has-data-[icon=inline-end]:pe-5",
+        sm: "h-10 gap-1 px-4 has-data-[icon=inline-start]:ps-3 has-data-[icon=inline-end]:pe-3",
+        xs: "h-8 gap-1 px-3 has-data-[icon=inline-start]:ps-2 has-data-[icon=inline-end]:pe-2 [&_svg:not([class*='size-'])]:size-3",
       },
       variant: {
         default: "bg-primary text-primary-foreground hover:bg-primary/80",

@@ -1,0 +1,27 @@
+/* @utility theme-pawsitive {
+  --cream: oklch(97.5% .008 90);
+  --sage: oklch(62% .06 142);
+  --sagedeep: oklch(46% .05 142);
+  --terracotta: oklch(66% .12 45);
+  --ink: oklch(22% .02 75);
+} */
+
+.theme-pawsitive {
+  --background: oklch(97.5% 0.008 90);
+  --foreground: oklch(22% 0.02 75);
+  --primary: oklch(46% 0.05 142);
+  --secondary: oklch(66% 0.12 45);
+}
+
+.shadow-clay {
+  box-shadow:
+    0 0 0 2px color-mix(in oklab, var(--primary) 15%, transparent),
+    10px 10px 0 color-mix(in oklab, var(--primary) 25%, transparent);
+  @apply transition-all duration-200;
+}
+
+.shadow-clay:hover {
+  box-shadow:
+    0 0 0 2px color-mix(in oklab, var(--primary) 15%, transparent),
+    14px 14px 0 color-mix(in oklab, var(--primary) 25%, transparent);
+}
